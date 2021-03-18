@@ -10,7 +10,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 * Install Charles proxy from https://www.charlesproxy.com/
 * Start Charles proxy
 * Enable SSL proxying for *.cnstrc.com 
-<img width="600" alt="Screen Shot 2021-03-16 at 2 11 55 PM" src="https://user-images.githubusercontent.com/45833304/111381180-96cf0a00-8662-11eb-997f-4bc8f1210b49.png">
+<img width="600" alt="Screen Shot 2021-03-16 at 2 11 55 PM" src="https://user-images.githubusercontent.com/45833304/111708219-abe29f00-8802-11eb-9caf-f9fafb46c02e.png">
 <img width="600" alt="Screen Shot 2021-03-16 at 2 12 44 PM" src="https://user-images.githubusercontent.com/45833304/111381426-f0cfcf80-8662-11eb-9e4b-018dd4e40bbc.png">
 ​
 
