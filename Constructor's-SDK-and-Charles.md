@@ -15,7 +15,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 </kbd>
 <br/><br/>
 <kbd>
-<img width="600" alt="Screen Shot 2021-03-16 at 2 12 44 PM" src="https://user-images.githubusercontent.com/45833304/111381426-f0cfcf80-8662-11eb-9e4b-018dd4e40bbc.png">
+<img width="600" alt="Screen Shot 2021-03-16 at 2 12 44 PM" src="https://user-images.githubusercontent.com/45833304/112510999-3c633700-8d4f-11eb-9879-564700382755.png">
 </kbd>
 ​
 
