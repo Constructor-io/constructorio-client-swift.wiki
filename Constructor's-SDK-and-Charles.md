@@ -13,6 +13,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 2 11 55 PM" src="https://user-images.githubusercontent.com/45833304/111708219-abe29f00-8802-11eb-9caf-f9fafb46c02e.png">
 </kbd>
+<br/><br/>
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 2 12 44 PM" src="https://user-images.githubusercontent.com/45833304/111381426-f0cfcf80-8662-11eb-9e4b-018dd4e40bbc.png">
 </kbd>
@@ -24,6 +25,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 2 08 26 PM" src="https://user-images.githubusercontent.com/45833304/111381642-355b6b00-8663-11eb-926b-bd1d929063c7.png">
 </kbd>
+<br/><br/>
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 1 34 41 PM" src="https://user-images.githubusercontent.com/45833304/111381684-42785a00-8663-11eb-9d33-bb521524791c.png">
 </kbd>
@@ -93,6 +95,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <img width="200" alt="Screen Shot Charles 1" src="https://user-images.githubusercontent.com/45833304/111705686-573d2500-87fe-11eb-8b56-c947821d10aa.jpeg">
 </kbd>
 ​
+
 # From Charles Proxy
 * Clear existing traffic
 * Toggle to sequence instead of structure
