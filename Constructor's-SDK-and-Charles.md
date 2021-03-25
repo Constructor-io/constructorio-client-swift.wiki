@@ -32,22 +32,19 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 ​
 
 # Connect your iPhone to your computer 
-* Go to your WiFi settings
+* Go to your WiFi settings and select your current WiFi network to configure your proxy settings
 <kbd>
 <img width="200" alt="Screen Shot Mobile 1" src="https://user-images.githubusercontent.com/45833304/111705675-54dacb00-87fe-11eb-877e-8b2169fedf83.jpeg">
 </kbd>
 
-
-* Select your current WiFi network
 <kbd>
 <img width="200" alt="Screen Shot Mobile 2" src="https://user-images.githubusercontent.com/45833304/111707059-9ff5dd80-8800-11eb-998e-1d4085141874.jpeg">
 </kbd>
 
-
-* Configure your proxy settings
 <kbd>
 <img width="200" alt="Screen Shot Mobile 3" src="https://user-images.githubusercontent.com/45833304/111705706-5a381580-87fe-11eb-89cc-78984da5e1bc.jpeg">
 </kbd>
+<br/><br/>
 
 * Edit your proxy settings from None to Manual
 * Set your proxy server to your local IP Address
@@ -55,8 +52,9 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <kbd>
 <img width="200" alt="Screen Shot Mobile 4" src="https://user-images.githubusercontent.com/45833304/111706728-03334000-8800-11eb-948d-f112c416d951.jpeg">
 </kbd>
+<br/><br/>
 
-
+# Install SSL Certificate
 * In Charles, allow the incoming connection from your iPhone Device
 * From a browser on your device, visit  http://chls.pro/ssl and download the SSL certificate from Charles and install it
 <kbd>
@@ -80,6 +78,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <kbd>
 <img width="200" alt="Screen Shot Charles 4" src="https://user-images.githubusercontent.com/45833304/111705695-586e5200-87fe-11eb-88ed-a6a35ec5be16.jpeg">
 </kbd>
+<br/><br/>
 
 * If you are on iOS 10.3 or later, open the Settings.app and navigate to General > About > Certificate Trust Settings, and find the Charles Proxy certificate, and switch it on to enable full trust for it
 <kbd>
@@ -102,6 +101,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 2 51 56 PM" src="https://user-images.githubusercontent.com/45833304/111703944-9fa71380-87fb-11eb-92de-c7d9dd4f868c.png">
 </kbd>
+<br/><br/>
 
 * Filter traffic on cnstrc.com
 * Snoop on HTTPS traffic
