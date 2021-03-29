@@ -56,7 +56,7 @@ Make sure that you are connected to whatever VPN you need to be connected to in 
 
 # Install SSL Certificate
 * In Charles, allow the incoming connection from your iPhone Device
-* From a browser on your device, visit  http://chls.pro/ssl and download the SSL certificate from Charles and install it
+* Using Safari, visit  http://chls.pro/ssl and download the SSL certificate from Charles and install it
 <kbd>
 <img width="200" alt="Screen Shot Charles 5" src="https://user-images.githubusercontent.com/45833304/111708057-602ff580-8802-11eb-9def-4df873beb4d2.jpg">
 </kbd>
