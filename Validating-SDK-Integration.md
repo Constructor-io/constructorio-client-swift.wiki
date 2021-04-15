@@ -28,7 +28,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 <img width="1000" alt="Screen Shot 2021-04-15 at 8 58 08 AM" src="https://user-images.githubusercontent.com/45833304/114925940-9736fe00-9de4-11eb-9fa6-d7730fee9f8e.png">
 </kbd>
 
-# Validate Selecting a Autocomplete Suggestion
+# Validate Selecting an Autocomplete Suggestion
 
  * We should see the 'autocomplete select' event fire when selecting a suggestion in the autocomplete
    * `https://ac.cnstrc.com/autocomplete/[term]/select`
@@ -68,7 +68,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
    * item's id (`customer_id` query string parameters)
 <kbd>
 <img width="1000" alt="Screen Shot 2021-04-15 at 11 55 58 AM" src="https://user-images.githubusercontent.com/45833304/114925935-956d3a80-9de4-11eb-81f9-a0081d0a186f.png">
-</kbd
+</kbd>
 
 # Validate Browse Result Loaded
 
