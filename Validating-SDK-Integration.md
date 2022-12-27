@@ -115,3 +115,11 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
    * items being purchased (`items` request payload)
    * total cost (`revenue` request payload)
    * order id (`order_id` request payload)
+
+# Validate Item Detail Load
+
+ * We should see the 'item_detail_load' event fire when visiting a product detail page.
+   * `https://ac.cnstrc.com/v2/behavioral_action/item_detail_load`
+ * We should see a network event containing: 
+   * item id of item loaded (`item` request payload)
+   * item name of item loaded (`item_name` request payload)
