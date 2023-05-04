@@ -121,5 +121,17 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
  * We should see the 'item_detail_load' event fire when visiting a product detail page.
    * `https://ac.cnstrc.com/v2/behavioral_action/item_detail_load`
  * We should see a network event containing: 
-   * item id of item loaded (`item` request payload)
-   * item name of item loaded (`item_name` request payload)
+   * total cost (`revenue` request payload)
+   * order id (`order_id` request payload)
+   * items being purchased (`items` request payload)
+<pre> items: [
+           { 
+             item_id: '6501SB', // Required - Product ID 
+             variation_id: '387758'. // Optional - Variation ID
+           },
+           {
+             item_id: 'SB82',
+             variation_id: '386874',
+           },
+           . . .
+         ] </pre>
