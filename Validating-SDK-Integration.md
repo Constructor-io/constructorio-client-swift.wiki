@@ -102,6 +102,32 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 <img width="1000" alt="Screen Shot 2021-04-14 at 5 11 47 PM" src="https://user-images.githubusercontent.com/45833304/114898867-5977ac80-9dc7-11eb-9579-3acc789ae9c2.png">
 </kbd>
 
+# Validate Recommendation Result View
+
+ * We should see the 'recommendation result view' event fire when the user scrolls past a recommendation carousel/pod.
+   * [trackRecommendationsResultsView](https://constructor-io.github.io/constructorio-client-swift/Classes/ConstructorIO.html#/s:23ConstructorAutocomplete0A2IOC30trackRecommendationResultsView5podID03numF6Viewed10resultPage0L5Count11sectionName0lI017completionHandlerySS_SiSgA2LSSSgAMyAA20TrackingTaskResponseCcSgtF)
+   * `https://ac.cnstrc.com/v2/behavioral_action/recommendation_result_view`
+ * We should see a network event containing:
+   * event's pod id (`pod_id` request payload)
+   * items viewed (`items` request payload)
+   * number of results viewed (`num_results_viewed` request payload)
+<kbd>
+<img width="1000" alt="Screenshot 2024-02-08 at 10 30 51 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/29430885-3dc5-4a49-a974-4d44096b74a5">
+</kbd>
+
+# Validate Recommendations Result Clicked
+
+ * We should see the 'recommendations result click' event fire when clicking on a recommendation item.
+   * [trackRecommendationResultClick](https://constructor-io.github.io/constructorio-client-swift/Classes/ConstructorIO.html#/s:23ConstructorAutocomplete0A2IOC30trackRecommendationResultClick5podID08strategyI008customerI009variationI017numResultsPerPage06resultP00Q5Count0q10PositionOnP011sectionName0qI017completionHandlerySS_SSSgSSAPSiSgA3q2PyAA20TrackingTaskResponseCcSgtF)
+   * `https://ac.cnstrc.com/v2/behavioral_action/recommendation_result_click`
+ * We should see a network event containing:
+   * event's pod id (`pod_id` request payload)
+   * item's id (`item_id` request payload)
+<kbd>
+<img width="1000" alt="Screenshot 2024-02-08 at 10 32 04 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/723ca695-3d7c-49ba-b64d-e9c7d3acf88d">
+
+</kbd>
+
 # Validate Add to Cart
 
  * We should see the 'conversion' event fire when adding an item to the cart
