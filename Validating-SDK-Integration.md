@@ -109,10 +109,9 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
    * `https://ac.cnstrc.com/v2/behavioral_action/recommendation_result_view`
  * We should see a network event containing:
    * event's pod id (`pod_id` request payload)
-   * items viewed (`items` request payload)
    * number of results viewed (`num_results_viewed` request payload)
 <kbd>
-<img width="1000" alt="Screenshot 2024-02-08 at 10 40 04 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/9c070753-3488-4bbb-ade6-fb7b1d304d4c">
+<img width="1000" alt="Screenshot 2024-02-08 at 10 46 01 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/6c23a56d-b9f9-4d8d-a6bc-7228a2ec2414">
 </kbd>
 
 # Validate Recommendations Result Clicked
