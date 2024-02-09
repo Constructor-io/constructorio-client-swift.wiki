@@ -112,7 +112,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
    * items viewed (`items` request payload)
    * number of results viewed (`num_results_viewed` request payload)
 <kbd>
-<img width="1000" alt="Screenshot 2024-02-08 at 10 30 51 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/29430885-3dc5-4a49-a974-4d44096b74a5">
+<img width="1000" alt="Screenshot 2024-02-08 at 10 40 04 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/9c070753-3488-4bbb-ade6-fb7b1d304d4c">
 </kbd>
 
 # Validate Recommendations Result Clicked
@@ -124,8 +124,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
    * event's pod id (`pod_id` request payload)
    * item's id (`item_id` request payload)
 <kbd>
-<img width="1000" alt="Screenshot 2024-02-08 at 10 32 04 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/723ca695-3d7c-49ba-b64d-e9c7d3acf88d">
-
+<img width="1000" alt="Screenshot 2024-02-08 at 10 39 45 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/00d1db06-0bff-4663-81ef-8cd90f0ff026">
 </kbd>
 
 # Validate Add to Cart
