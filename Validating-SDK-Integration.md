@@ -130,13 +130,18 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
  * We should see the 'conversion' event fire when adding an item to the cart
    * [trackConversion](https://constructor-io.github.io/constructorio-client-swift/Classes/ConstructorIO.html#/s:23ConstructorAutocomplete0A2IOC15trackConversion8itemName10customerID09variationI07revenue10searchTerm07sectionG014conversionType17completionHandlerySS_S2SSgSdSgA3MyAA20TrackingTaskResponseCcSgtF)
-   * `https://ac.cnstrc.com/autocomplete/[term]/conversion`
+   * `https://ac.cnstrc.com/v2/behavioral_action/conversion`
  * We should see a network event containing:
-   * item's name (`name` query string parameters)
-   * item's id (`customer_id` query string parameters)
-   * item's price (`revenue` query string parameters)
+   * item's name (`item_name` request payload)
+   * item's id (`item_id` request payload)
+   * variation id if available (`variation_id` request payload)
+       * This is the id of the selected variation that was added to cart
+   * item's price (`revenue` request payload)
+   * conversion type (`type` request payload)
+   * The search term that lead to a conversion (`search_term` request payload)
+       * Defaults to `TERM_UNKNOWN` if nothing is specified
 <kbd>
-<img width="1000" alt="Screen Shot 2021-04-14 at 5 12 28 PM" src="https://user-images.githubusercontent.com/45833304/114898871-5aa8d980-9dc7-11eb-8a4a-314b5b1beb02.png">
+<img width="1000" alt="Screenshot 2025-01-08 at 6 40 28 PM" src="https://github.com/user-attachments/assets/16c0929d-b3aa-485d-a1a6-79201b6197e8" />
 </kbd>
 
 # Validate Purchase
